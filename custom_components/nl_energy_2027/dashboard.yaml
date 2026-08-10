@@ -1,0 +1,86 @@
+title: NL Energy 2027
+views:
+  - title: Overzicht
+    path: nl-energy-2027
+    icon: mdi:solar-power-variant
+    cards:
+      - type: heading
+        heading: 2026 versus 2027
+        icon: mdi:transmission-tower
+      - type: grid
+        columns: 2
+        square: false
+        cards:
+          - type: tile
+            entity: sensor.nl_energy_2027_kosten_met_saldering_2026
+            name: Kosten 2026
+            icon: mdi:cash-check
+          - type: tile
+            entity: sensor.nl_energy_2027_kosten_zonder_saldering_2027
+            name: Kosten 2027
+            icon: mdi:cash-remove
+          - type: tile
+            entity: sensor.nl_energy_2027_extra_kosten_2027
+            name: Verschil 2027
+            icon: mdi:compare-horizontal
+          - type: tile
+            entity: sensor.nl_energy_2027_verwerkte_uren
+            name: Verwerkte historie
+            icon: mdi:history
+
+      - type: heading
+        heading: Teruglevering en eigen verbruik
+        icon: mdi:solar-panel
+      - type: entities
+        entities:
+          - entity: sensor.nl_energy_2027_teruglevering_analyseperiode
+            name: Teruglevering
+          - entity: sensor.nl_energy_2027_kosten_teruglevering
+            name: Terugleverkosten
+          - entity: sensor.nl_energy_2027_opbrengst_teruglevering
+            name: Bruto opbrengst
+          - entity: sensor.nl_energy_2027_netto_terugleververgoeding
+            name: Netto opbrengst
+          - entity: sensor.nl_energy_2027_effectieve_terugleververgoeding
+            name: Effectief per kWh
+          - entity: sensor.nl_energy_2027_direct_eigen_verbruik
+            name: Direct eigen verbruik
+          - entity: sensor.nl_energy_2027_percentage_eigen_verbruik
+            name: Eigen verbruik
+          - entity: sensor.nl_energy_2027_besparing_eigen_verbruik
+            name: Besparing eigen verbruik
+
+      - type: heading
+        heading: Thuisaccu
+        icon: mdi:home-battery
+      - type: grid
+        columns: 2
+        square: false
+        cards:
+          - type: tile
+            entity: sensor.nl_energy_2027_optimale_thuisaccu_capaciteit
+            name: Financieel optimaal
+            icon: mdi:battery-heart-variant
+          - type: tile
+            entity: sensor.nl_energy_2027_technisch_optimale_thuisaccu_capaciteit
+            name: Technisch optimaal
+            icon: mdi:battery-high
+          - type: tile
+            entity: sensor.nl_energy_2027_kosten_zonder_saldering_thuisaccu
+            name: Kosten met accu
+            icon: mdi:home-lightning-bolt
+          - type: tile
+            entity: sensor.nl_energy_2027_besparing_thuisaccu
+            name: Operationele besparing
+            icon: mdi:piggy-bank
+          - type: tile
+            entity: sensor.nl_energy_2027_financieel_resultaat_thuisaccu
+            name: Besparing incl. afschrijving
+            icon: mdi:finance
+
+      - type: button
+        name: Opnieuw berekenen
+        icon: mdi:calculator-variant
+        tap_action:
+          action: perform-action
+          perform_action: nl_energy_2027.recalculate

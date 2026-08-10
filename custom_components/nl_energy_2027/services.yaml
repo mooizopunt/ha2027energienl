@@ -1,0 +1,10 @@
+recalculate:
+  name: Opnieuw berekenen
+  description: Lees de Home Assistant long-term statistics opnieuw en bereken alle 2026/2027- en accuscenario's.
+  fields:
+    entry_id:
+      name: Configuratie-ID
+      description: Optioneel. Laat leeg om alle NL Energy 2027-configuraties te vernieuwen.
+      required: false
+      selector:
+        text:

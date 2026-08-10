@@ -1,0 +1,14 @@
+{
+  "domain": "nl_energy_2027",
+  "name": "NL Energy 2027",
+  "codeowners": ["@mooizopunt"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/mooizopunt/nl_energy_2027",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/mooizopunt/nl_energy_2027/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

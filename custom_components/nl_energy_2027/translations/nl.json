@@ -1,0 +1,88 @@
+{
+  "title": "NL Energy 2027",
+  "config": {
+    "step": {
+      "user": {
+        "title": "NL Energy 2027 instellen",
+        "description": "Kies cumulatieve energiesensoren met long-term statistics. De integratie rekent het gekozen historische jaar uur voor uur door.",
+        "data": {
+          "grid_import_entity": "Netafname",
+          "grid_export_entity": "Teruglevering",
+          "solar_production_entity": "Zonneproductie (optioneel)",
+          "analysis_year": "Historisch analysejaar",
+          "buy_price": "Totale inkoopprijs (€/kWh)",
+          "sell_price": "Terugleververgoeding (€/kWh)",
+          "feed_in_cost_mode": "Model terugleverkosten",
+          "feed_in_cost_value": "Waarde terugleverkosten",
+          "feed_in_cost_tiers": "Jaarstaffels (minimum kWh:kostprijs)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Energie en tarieven",
+        "data": {
+          "grid_import_entity": "Netafname",
+          "grid_export_entity": "Teruglevering",
+          "solar_production_entity": "Zonneproductie (optioneel)",
+          "analysis_year": "Historisch analysejaar",
+          "buy_price": "Totale inkoopprijs (€/kWh)",
+          "sell_price": "Terugleververgoeding (€/kWh)",
+          "feed_in_cost_mode": "Model terugleverkosten",
+          "feed_in_cost_value": "Waarde terugleverkosten",
+          "feed_in_cost_tiers": "Jaarstaffels (minimum kWh:kostprijs)"
+        }
+      },
+      "battery": {
+        "title": "Thuisaccu-simulator",
+        "data": {
+          "battery_capacities": "Te simuleren capaciteiten (kWh)",
+          "battery_charge_power": "Maximaal laadvermogen (kW)",
+          "battery_discharge_power": "Maximaal ontlaadvermogen (kW)",
+          "battery_charge_efficiency": "Laadrendement (0-1)",
+          "battery_discharge_efficiency": "Ontlaadrendement (0-1)",
+          "battery_min_soc_percent": "Minimum SOC (%)",
+          "battery_max_soc_percent": "Maximum SOC (%)",
+          "battery_cost_per_kwh": "Aanschafprijs accu (€/kWh)",
+          "battery_lifetime_years": "Afschrijving/levensduur (jaar)",
+          "update_interval_minutes": "Herberekenen iedere (minuten)"
+        }
+      }
+    }
+  },
+  "selector": {
+    "feed_in_cost_mode": {
+      "options": {
+        "none": "Geen terugleverkosten",
+        "per_kwh": "Bedrag per teruggeleverde kWh",
+        "fixed_year": "Vast bedrag per jaar",
+        "annual_tiers": "Jaarstaffel op teruglevering"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "cost_saldering_2026": {"name": "Kosten met saldering 2026"},
+      "cost_2027": {"name": "Kosten zonder saldering 2027"},
+      "feed_in_costs": {"name": "Kosten teruglevering"},
+      "feed_in_revenue": {"name": "Opbrengst teruglevering"},
+      "net_feed_in_revenue": {"name": "Netto terugleververgoeding"},
+      "effective_feed_in_rate": {"name": "Effectieve terugleververgoeding"},
+      "direct_self_consumption": {"name": "Direct eigen verbruik"},
+      "self_consumption_percent": {"name": "Percentage eigen verbruik"},
+      "self_consumption_savings": {"name": "Besparing eigen verbruik"},
+      "cost_2027_with_battery": {"name": "Kosten zonder saldering + thuisaccu"},
+      "battery_savings": {"name": "Besparing thuisaccu"},
+      "optimal_battery_capacity": {"name": "Optimale thuisaccu capaciteit"},
+      "technical_optimal_battery_capacity": {"name": "Technisch optimale thuisaccu capaciteit"},
+      "financial_battery_result": {"name": "Financieel resultaat thuisaccu"},
+      "extra_cost_2027": {"name": "Extra kosten 2027"},
+      "grid_import": {"name": "Netafname analyseperiode"},
+      "grid_export": {"name": "Teruglevering analyseperiode"},
+      "solar_production": {"name": "Zonneproductie analyseperiode"},
+      "hours_processed": {"name": "Verwerkte uren"}
+    }
+  }
+}
