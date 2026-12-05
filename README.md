@@ -71,13 +71,12 @@ This is a **scenario calculator**, not an energy bill or tax filing tool.
 
 ## Installation via HACS custom repository
 
-1. Publish this repository on GitHub as `mooizopunt/nl_energy_2027`.
-2. In HACS open **Integrations**.
-3. Open the three-dot menu and choose **Custom repositories**.
-4. Add `https://github.com/mooizopunt/nl_energy_2027` and choose **Integration**.
-5. Install **NL Energy 2027**.
-6. Restart Home Assistant.
-7. Go to **Settings → Devices & services → Add integration** and search for
+1. In HACS open **Integrations**.
+2. Open the three-dot menu and choose **Custom repositories**.
+3. Add `https://github.com/mooizopunt/ha2027energienl` and choose **Integration**.
+4. Install **NL Energy 2027**.
+5. Restart Home Assistant.
+6. Go to **Settings → Devices & services → Add integration** and search for
    **NL Energy 2027**.
 
 ## Required Home Assistant sensors
